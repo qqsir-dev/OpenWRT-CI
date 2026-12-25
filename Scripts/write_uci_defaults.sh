@@ -182,7 +182,7 @@ if echo "\$WRT_CONFIG" | grep -Eiq "X86|64|86"; then
   ensure_redirect ttyd_7681    7681  "\$WRT_IP"        7681  "tcp"
 
   # ESXi Web 
-  ensure_redirect esxi_http    8096  "192.168.50.11"  80    "tcp"
+  ensure_redirect esxi_http    8096  "192.168.50.11"  443    "tcp"
 
   uciq commit firewall
 
